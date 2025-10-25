@@ -12,5 +12,6 @@ jobs:
       app_name : catalogue
       app_env: dev
       enabled : true
+      ingress : false
 
   
